@@ -59,23 +59,8 @@ At inference, the EMA teacher and domain discriminators are discarded, leaving o
 | `V2V4Real -> V2U4Real` | $1\times$ (256 ch.) | 13.11 MB | 22.4 / 10.4 | **25.2 / 10.6** | **+2.8** |
 | `V2V4Real -> V2U4Real` | $32\times$ (8 ch.) | 0.41 MB | 20.2 / 10.2 | **26.0 / 10.3** | **+5.8** |
 
-## Citation
-
-If you find this work helpful for your research, please consider citing our paper (BibTeX will be updated with formal publication details upon acceptance):
-
-```bibtex
-@article{zhang2026comt,
-  title={CoMT: A Communication-Aware Mean Teacher Framework for Domain Adaptive Collaborative Perception},
-  author={Zhang, Lei and Zhao, Yongqiang and Wang, Binglu},
-  journal={IEEE Transactions on Cybernetics (Under Review)},
-  year={2026}
-}
-```
 
 ## Acknowledgements
 
 This project builds upon the open-source collaborative perception ecosystem, including OpenCOOD, V2V4Real, AirV2X, and V2U4Real. We thank the authors for making their datasets and codebases publicly available.
 
-## Contact
-
-For questions regarding this work, please contact Lei Zhang (`zl_hnly@163.com`).
