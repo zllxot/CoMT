@@ -32,13 +32,13 @@ Intermediate collaborative 3D detectors extend single-agent sensing range by exc
 Wireless bandwidth limits constrain only online deployment, whereas offline adaptation has full access to uncompressed multi-agent recordings. **CoMT** exploits this training-deployment asymmetry through an asymmetric Mean Teacher framework that repurposes mandatory channel compression as a coordinate-preserving perturbation on the shared BEV lattice, without modifying the deployed detector or adding runtime communication overhead.
 
 <p align="center">
-  <img src="assets/intro.png" width="100%" alt="CoMT Motivation and Trade-off Overview">
+  <img src="figures/intro.png" width="100%" alt="CoMT Motivation and Trade-off Overview">
 </p>
 
 ## Framework
 
 <p align="center">
-  <img src="assets/framework.png" width="100%" alt="CoMT Architecture">
+  <img src="figures/framework.png" width="100%" alt="CoMT Architecture">
 </p>
 
 CoMT integrates three coupled training mechanisms on top of dual-level adversarial alignment:
